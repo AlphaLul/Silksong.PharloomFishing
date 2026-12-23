@@ -26,9 +26,9 @@
       },
       "Silksong.GameLibs": {
         "type": "Direct",
-        "requested": "[*-*, )",
-        "resolved": "1.2.0-silksong1.0.29315",
-        "contentHash": "MwcUC0FMUn7aCwYHWgQegOBxNGgNBDie9nfg0GeodqbnfrHOjUZ06sZjq+0Iiz9/WBL8yd511YZujFS91FgVMw=="
+        "requested": "[1.2.0-silksong1.1.33404, )",
+        "resolved": "1.2.0-silksong1.1.33404",
+        "contentHash": "CZk39mXEq+8lEs/4iWdzApJWrb+uddcCquyh2UXHL/VrF7swMy4PTnJrxFWUIYwuqomjWlNPukyRhD0GSmy1cg=="
       },
       "UnityEngine.Modules": {
         "type": "Direct",

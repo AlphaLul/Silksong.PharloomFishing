@@ -259,7 +259,7 @@ public class FishingSpotInteractable : NPCControlBase
         Vector3 cachedPosition = _hc.transform.position;
         _cc.FreezeInPlace();
         _hc.transform.position = Vector3.Lerp(_hc.transform.position, _rippleTransform.position, _animationOffset);
-        _waterRegion.DoSplashIn(_rippleTransform, new Vector3(0, 1, 0), true);
+        _waterRegion.DoSplashIn(_rippleTransform, new Vector3(0, 1, 0), true, true);
         yield return new WaitForSeconds(_hc.animCtrl.GetCurrentClipDuration() - 0.1f);
         _hc.transform.position = cachedPosition;
         _cc.StopFreeze();

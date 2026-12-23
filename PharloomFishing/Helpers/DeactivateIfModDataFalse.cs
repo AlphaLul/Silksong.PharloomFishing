@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace PharloomFishing;
 
-public class DeactivateIfModDataFalse : MonoBehaviour, GameMapPinLayout.IEvaluateHook
+public class DeactivateIfModDataFalse : MonoBehaviour
 {
     private void Start()
     {

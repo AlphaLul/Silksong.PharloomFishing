@@ -78,7 +78,7 @@ public class CrawNPC : NPCControlBase
     {
         DialogueBox.EndConversation();
         HideTitle();
-        CallEndAction();
+        CallEndAction(new Action(this.OnEndDialogue));
         EnableInteraction();
     }
 
